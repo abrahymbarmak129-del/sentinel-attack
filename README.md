@@ -1,2 +1,9 @@
 # sentinel-attack
-Attack console for sentinel-attack-platform: authorised attack-surface probe (C++17).
+
+The attack console moved into the project it belongs to:
+
+* **console**: <https://abrahymbarmak129-del.github.io/sentinel-attack-platform/>
+* **source, C++ and web UI together**: <https://github.com/abrahymbarmak129-del/sentinel-attack-platform>
+
+This repository now only holds a redirect page at `docs/index.html` so older links
+keep working. Nothing is developed here.
